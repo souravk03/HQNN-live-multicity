@@ -7102,5 +7102,23 @@
     "target": "PRmsl",
     "kind": "finetune",
     "mean_change": -2.9e-05
+  },
+  {
+    "date": "2026-11-26",
+    "target": "TMP2m",
+    "kind": "finetune",
+    "mean_change": 4.3e-05
+  },
+  {
+    "date": "2026-11-26",
+    "target": "RH2m",
+    "kind": "finetune",
+    "mean_change": -4.2e-05
+  },
+  {
+    "date": "2026-11-26",
+    "target": "PRmsl",
+    "kind": "finetune",
+    "mean_change": -6.3e-05
   }
 ]
